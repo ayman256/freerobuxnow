@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Robux - Claim Your Reward</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); min-height: 100vh; display: flex; justify-content: center; align-items: center; color: #333;">
+    
+    <div style="max-width: 900px; width: 100%; padding: 20px;">
+        <!-- Header -->
+        <header style="text-align: center; margin-bottom: 30px;">
+            <h1 style="color: white; font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">FREE ROBUX</h1>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Claim your free Robux by selecting your device type and amount</p>
+        </header>
+        
+        <!-- Main Content -->
+        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.25);">
+            <div style="display: flex; flex-wrap: wrap;">
+                <!-- Device Selection -->
+                <div style="flex: 1; min-width: 300px; padding: 40px; background: #f8f9fa;">
+                    <h2 style="color: #333; margin-top: 0; font-size: 1.8rem;">Enter Your Username</h2>
+                    <p style="color: #6c757d;">Enter your Roblox username to receive free Robux</p>
+                    
+                    <div style="margin: 20px 0;">
+                        <div style="position: relative;">
+                            <i class="fas fa-user" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #6c757d;"></i>
+                            <input type="text" id="username" placeholder="Your Roblox username" style="width: 100%; padding: 15px 15px 15px 45px; border: 2px solid #e9ecef; border-radius: 10px; font-size: 1rem; transition: all 0.3s ease;" onfocus="this.style.borderColor='#6a11cb';" onblur="this.style.borderColor='#e9ecef'; validateUsername();">
+                        </div>
+                        <div id="usernameError" style="color: #dc3545; font-size: 0.9rem; margin-top: 5px; display: none;">
+                            <i class="fas fa-exclamation-circle"></i> Please enter a valid username
+                        </div>
+                    </div>
+                    
+                    <h2 style="color: #333; margin-top: 40px; font-size: 1.8rem;">Select Your Device</h2>
+                    <p style="color: #6c757d;">Choose your device type to claim your free Robux</p>
+                    
+                    <div style="margin: 30px 0;">
+                        <div class="device-option" style="display: flex; align-items: center; padding: 20px; background: white; border-radius: 15px; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(0,0,0,0.1)';" onclick="selectDevice(this, 'iphone')">
+                            <i class="fab fa-apple" style="font-size: 32px; color: #6a11cb; margin-right: 20px;"></i>
+                            <div>
+                                <div style="font-weight: bold; color: #333; font-size: 1.2rem;">iPhone</div>
+                                <div style="color: #6c757d; font-size: 0.9rem;">Get free Robux on your iOS device</div>
+                            </div>
+                        </div>
+                        
+                        <div class="device-option" style="display: flex; align-items: center; padding: 20px; background: white; border-radius: 15px; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(0,0,0,0.1)';" onclick="selectDevice(this, 'android')">
+                            <i class="fab fa-android" style="font-size: 32px; color: #6a11cb; margin-right: 20px;"></i>
+                            <div>
+                                <div style="font-weight: bold; color: #333; font-size: 1.2rem;">Android</div>
+                                <div style="color: #6c757d; font-size: 0.9rem;">Get free Robux on your Android device</div>
+                            </div>
+                        </div>
+                        
+                        <div class="device-option" style="display: flex; align-items: center; padding: 20px; background: white; border-radius: 15px; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(0,0,0,0.1)';" onclick="selectDevice(this, 'pc')">
+                            <i class="fas fa-desktop" style="font-size: 32px; color: #6a11cb; margin-right: 20px;"></i>
+                            <div>
+                                <div style="font-weight: bold; color: #333; font-size: 1.2rem;">PC</div>
+                                <div style="color: #6c757d; font-size: 0.9rem;">Get free Robux on your computer</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h2 style="color: #333; margin-top: 40px; font-size: 1.8rem;">Select Robux Amount</h2>
+                    <p style="color: #6c757d;">Choose how many free Robux you want to claim</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin: 20px 0;">
+                        <div class="robux-option" style="padding: 20px; background: white; border-radius: 15px; text-align: center; cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 15px rgba(0,0,0,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';" onclick="selectRobux(this, 100)">
+                            <div style="font-size: 1.5rem; font-weight: bold; color: #6a11cb;">100</div>
+                            <div style="color: #6c757d; font-size: 0.9rem;">Robux</div>
+                        </div>
+                        
+                        <div class="robux-option" style="padding: 20px; background: white; border-radius: 15px; text-align: center; cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 15px rgba(0,0,0,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';" onclick="selectRobux(this, 1000)">
+                            <div style="font-size: 1.5rem; font-weight: bold; color: #6a11cb;">1,000</div>
+                            <div style="color: #6c757d; font-size: 0.9rem;">Robux</div>
+                        </div>
+                        
+                        <div class="robux-option" style="padding: 20px; background: white; border-radius: 15px; text-align: center; cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 15px rgba(0,0,0,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';" onclick="selectRobux(this, 5000)">
+                            <div style="font-size: 1.5rem; font-weight: bold; color: #6a11cb;">5,000</div>
+                            <div style="color: #6c757d; font-size: 0.9rem;">Robux</div>
+                        </div>
+                        
+                        <div class="robux-option" style="padding: 20px; background: white; border-radius: 15px; text-align: center; cursor: pointer; border: 2px solid #e9ecef; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 15px rgba(0,0,0,0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';" onclick="selectRobux(this, 10000)">
+                            <div style="font-size: 1.5rem; font-weight: bold; color: #6a11cb;">10,000</div>
+                            <div style="color: #6c757d; font-size: 0.9rem;">Robux</div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: rgba(106, 17, 203, 0.1); padding: 20px; border-radius: 15px; margin-top: 30px;">
+                        <h3 style="color: #6a11cb; margin-top: 0;"><i class="fas fa-gift" style="margin-right: 10px;"></i> Free Robux Offer</h3>
+                        <p style="color: #6c757d; margin-bottom: 0;">This is a limited time offer to get free Robux for your account. No payment required!</p>
+                    </div>
+                </div>
+                
+                <!-- Order Summary -->
+                <div style="flex: 1; min-width: 300px; padding: 40px; background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; position: relative;">
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.2); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">
+                        <i class="fas fa-clock" style="margin-right: 5px;"></i> Limited Time
+                    </div>
+                    
+                    <h2 style="margin-top: 0; font-size: 1.8rem;">Your Free Robux</h2>
+                    <p>Claim your free Robux by completing verification</p>
+                    
+                    <div style="margin: 30px 0;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2);">
+                            <span>Username:</span>
+                            <span id="usernameText">Not entered</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2);">
+                            <span>Selected Device:</span>
+                            <span id="selectedDeviceText">Not selected</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2);">
+                            <span>Robux Amount:</span>
+                            <span id="robuxAmountText">0 Robux</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2);">
+                            <span>Price:</span>
+                            <span><strong>FREE</strong></span>
+                        </div>
+                    </div>
+                    
+                    <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 15px; margin-bottom: 30px;">
+                        <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem;">
+                            <span>Total:</span>
+                            <span>FREE</span>
+                        </div>
+                    </div>
+                    
+                    <button id="getNowBtn" style="width: 100%; padding: 18px; background: white; color: #6a11cb; border: none; border-radius: 50px; font-size: 1.2rem; font-weight: bold; cursor: pointer; box-shadow: 0 8px 25px rgba(0,0,0,0.3); transition: all 0.3s ease; opacity: 0.7;" onmouseover="if(!this.disabled) { this.style.transform='translateY(-3px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.4)'; }" onmouseout="if(!this.disabled) { this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.3)'; }" onclick="showNotification()" disabled>
+                        GET FREE ROBUX <i class="fas fa-gift" style="margin-left: 10px;"></i>
+                    </button>
+                    
+                    <div style="display: flex; justify-content: center; margin-top: 30px; font-size: 0.9rem;">
+                        <div style="display: flex; align-items: center; margin: 0 15px;">
+                            <i class="fas fa-lock" style="margin-right: 10px;"></i>
+                            <span>Secure Verification</span>
+                        </div>
+                        <div style="display: flex; align-items: center; margin: 0 15px;">
+                            <i class="fas fa-check-circle" style="margin-right: 10px;"></i>
+                            <span>No Payment Needed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Features Section -->
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; margin-top: 40px;">
+            <div style="flex: 1; min-width: 250px; background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 20px; border-radius: 15px; margin: 10px; text-align: center;">
+                <i class="fas fa-rocket" style="font-size: 2.5rem; color: white; margin-bottom: 15px;"></i>
+                <h3 style="color: white; margin: 10px 0;">Instant Delivery</h3>
+                <p style="color: rgba(255,255,255,0.9); margin: 0;">Get your Robux immediately after verification</p>
+            </div>
+            <div style="flex: 1; min-width: 250px; background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 20px; border-radius: 15px; margin: 10px; text-align: center;">
+                <i class="fas fa-users" style="font-size: 2.5rem; color: white; margin-bottom: 15px;"></i>
+                <h3 style="color: white; margin: 10px 0;">100% Free</h3>
+                <p style="color: rgba(255,255,255,0.9); margin: 0;">No credit card required, no hidden fees</p>
+            </div>
+            <div style="flex: 1; min-width: 250px; background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); padding: 20px; border-radius: 15px; margin: 10px; text-align: center;">
+                <i class="fas fa-shield-alt" style="font-size: 2.5rem; color: white; margin-bottom: 15px;"></i>
+                <h3 style="color: white; margin: 10px 0;">Safe & Secure</h3>
+                <p style="color: rgba(255,255,255,0.9); margin: 0;">Secure verification process protects your account</p>
+            </div>
+        </div>
+        
+        <!-- Notification -->
+        <div id="notification" style="position: fixed; top: 20px; right: 20px; background: white; padding: 25px; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.25); z-index: 1000; display: none; max-width: 400px; animation: slideIn 0.5s forwards;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h3 style="margin: 0; color: #333; display: flex; align-items: center;">
+                    <i class="fas fa-check-circle" style="color: #6a11cb; margin-right: 10px;"></i> Complete Verification
+                </h3>
+                <i class="fas fa-times" style="cursor: pointer; color: #6c757d;" onclick="closeNotification()"></i>
+            </div>
+            <p style="margin-bottom: 25px; color: #6c757d; line-height: 1.6;">Please complete the verification process by visiting our secure partner site to claim your free Robux:</p>
+            <a href="https://lockverify.org/cl/i/n62pxn" style="display: block; background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); color: white; text-align: center; padding: 15px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 5px 15px rgba(106, 17, 203, 0.4); transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 20px rgba(106, 17, 203, 0.6)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(106, 17, 203, 0.4)';">Complete Verification Now</a>
+        </div>
+        
+        <!-- Overlay -->
+        <div id="overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 999; display: none;"></div>
+    </div>
+
+    <script>
+        let selectedDevice = null;
+        let selectedRobuxAmount = null;
+        let usernameValid = false;
+        
+        // Validate username
+        function validateUsername() {
+            const username = document.getElementById('username').value.trim();
+            const errorElement = document.getElementById('usernameError');
+            
+            if (username.length < 3 || username.length > 20) {
+                errorElement.style.display = 'block';
+                usernameValid = false;
+            } else {
+                errorElement.style.display = 'none';
+                usernameValid = true;
+                document.getElementById('usernameText').textContent = username;
+            }
+            
+            // Enable the button if all fields are valid
+            checkSelections();
+        }
+        
+        // Device selection
+        function selectDevice(element, deviceType) {
+            document.querySelectorAll('.device-option').forEach(opt => {
+                opt.style.borderColor = '#e9ecef';
+                opt.style.backgroundColor = 'white';
+            });
+            
+            element.style.borderColor = '#6a11cb';
+            element.style.backgroundColor = '#f0f8ff';
+            
+            let deviceName = '';
+            switch(deviceType) {
+                case 'iphone':
+                    deviceName = 'iPhone';
+                    break;
+                case 'android':
+                    deviceName = 'Android';
+                    break;
+                case 'pc':
+                    deviceName = 'PC';
+                    break;
+            }
+            
+            document.getElementById('selectedDeviceText').textContent = deviceName;
+            selectedDevice = deviceType;
+            
+            // Enable the button if all fields are valid
+            checkSelections();
+        }
+        
+        // Robux amount selection
+        function selectRobux(element, amount) {
+            document.querySelectorAll('.robux-option').forEach(opt => {
+                opt.style.borderColor = '#e9ecef';
+                opt.style.backgroundColor = 'white';
+            });
+            
+            element.style.borderColor = '#6a11cb';
+            element.style.backgroundColor = '#f0f8ff';
+            
+            document.getElementById('robuxAmountText').textContent = amount.toLocaleString() + ' Robux';
+            selectedRobuxAmount = amount;
+            
+            // Enable the button if all fields are valid
+            checkSelections();
+        }
+        
+        // Check if all selections are made
+        function checkSelections() {
+            if (usernameValid && selectedDevice && selectedRobuxAmount) {
+                document.getElementById('getNowBtn').disabled = false;
+                document.getElementById('getNowBtn').style.opacity = '1';
+            } else {
+                document.getElementById('getNowBtn').disabled = true;
+                document.getElementById('getNowBtn').style.opacity = '0.7';
+            }
+        }
+        
+        // Notification functions
+        function showNotification() {
+            document.getElementById('overlay').style.display = 'block';
+            document.getElementById('notification').style.display = 'block';
+        }
+        
+        function closeNotification() {
+            document.getElementById('overlay').style.display = 'none';
+            document.getElementById('notification').style.display = 'none';
+        }
+    </script>
+
+    <style>
+        @keyframes slideIn {
+            from { transform: translateX(100px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        /* Poppins font import */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+    </style>
+</body>
+</html>
